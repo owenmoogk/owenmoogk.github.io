@@ -1,5 +1,4 @@
-import { Box, Flex, Text, Title } from '@mantine/core';
-import { GithubCard } from 'github-repo-card';
+import { Box, Flex, Text } from '@mantine/core';
 import { Helmet } from 'react-helmet-async';
 import { FaExternalLinkAlt, FaGithub } from 'react-icons/fa';
 import { Link, useParams } from 'react-router-dom';
