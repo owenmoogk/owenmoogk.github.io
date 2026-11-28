@@ -1,0 +1,10 @@
+{
+    "title": "Asteroid Impact Simulator",
+    "date": "October 4, 2025",
+    "types": [
+        "React",
+        "Typescript"
+    ],
+    "featured": true,
+    "description": "Simulator for near-Earth asteroid impacts and deflection strategies, built for NASA Space Apps 2025."
+}
