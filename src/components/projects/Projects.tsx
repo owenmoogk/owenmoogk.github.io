@@ -1,14 +1,14 @@
-import { Box, Flex } from '@mantine/core';
+import { Box } from '@mantine/core';
 import { useElementSize } from '@mantine/hooks';
 import { useState } from 'react';
 import { Link } from 'react-router';
 
 import ProjectCard from './ProjectCard';
 import data from '../../api/projects.json';
-import FilterButton from '../common/FilterButton';
+import TagFilters, { tagKey } from '../common/TagFilters';
 import type { Project } from '@api/projects';
 
-const projectData = data as Project[];
+const featuredProjects = (data as Project[]).filter((p) => p.featured);
 
 const CARD_MIN = 250;
 const CARD_MAX = 320;
@@ -39,38 +39,13 @@ export default function ProjectPage() {
         These are some of my favorite projects. For a complete list, have a look{' '}
         <Link to="/projects/directory">here</Link>.
       </p>
-      <Flex my={20} wrap="wrap">
-        <FilterButton
-          name=""
-          displayName="All"
-          setFilter={setFilter}
+      <Box my={20}>
+        <TagFilters
+          items={featuredProjects}
           filter={filter}
-        />
-        <FilterButton
-          name="python"
-          displayName="Python"
           setFilter={setFilter}
-          filter={filter}
         />
-        <FilterButton
-          name="javascript"
-          displayName="Javascript"
-          setFilter={setFilter}
-          filter={filter}
-        />
-        <FilterButton
-          name="react"
-          displayName="React"
-          setFilter={setFilter}
-          filter={filter}
-        />
-        <FilterButton
-          name="solidworks"
-          displayName="SolidWorks"
-          setFilter={setFilter}
-          filter={filter}
-        />
-      </Flex>
+      </Box>
 
       <Box
         ref={gridRef}
@@ -82,13 +57,14 @@ export default function ProjectPage() {
           justifyContent: cols === 1 ? 'center' : 'start',
         }}
       >
-        {projectData.map((data, key) => {
-          const dataTypes = data.types.map((item) => item.toLowerCase());
-          if (data.featured && (dataTypes.includes(filter) || filter === '')) {
-            return <ProjectCard data={data} key={key} />;
-          }
-          return null;
-        })}
+        {featuredProjects
+          .filter(
+            (project) =>
+              filter === '' || project.types.some((t) => tagKey(t) === filter)
+          )
+          .map((project) => (
+            <ProjectCard data={project} key={project.name} />
+          ))}
       </Box>
     </Box>
   );

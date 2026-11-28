@@ -23,3 +23,29 @@
 		}
 	}
 }
+.project-directory {
+	.directory-row {
+		display: block;
+		color: inherit;
+		text-decoration: none;
+
+		> div {
+			border-radius: 6px;
+			transition: background 0.15s;
+		}
+
+		&:hover > div {
+			background: var(--mantine-color-default-hover);
+		}
+	}
+
+	// Timeline line beside each year's projects (desktop only, where the year
+	// sits in its own column)
+	@media (min-width: 48em) {
+		.directory-year {
+			border-left: 1px solid var(--mantine-color-default-border);
+			padding-left: 20px;
+			padding-bottom: 20px;
+		}
+	}
+}
