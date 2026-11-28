@@ -2,9 +2,7 @@
     "title": "Shockingly Moral",
     "date": "May 28, 2022",
     "types": [
-        "MIT-AI",
-        "C++",
-        "Arduino"
+        "C++"
     ],
     "description": "Shocking project, made at Jamhacks 6",
     "featured": true

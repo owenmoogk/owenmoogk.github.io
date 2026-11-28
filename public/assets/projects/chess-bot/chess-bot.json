@@ -2,8 +2,7 @@
     "title": "Chess Robot",
     "date": "December 2, 2022",
     "types": [
-        "C++",
-        "EV3"
+        "C++"
     ],
     "description": "Chess Playing Robot",
     "featured": true
