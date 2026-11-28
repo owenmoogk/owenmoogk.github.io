@@ -1,11 +1,8 @@
 projects to add:
-	gists
 	elastic-car
 	toyota-stickers
-	revit-house
 	django-twitter
 	pomodoro-timer-extension
-	ball balancing robot
 
 projects to move to featured (after a re-work):
 	email bot

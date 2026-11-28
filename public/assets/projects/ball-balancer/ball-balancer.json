@@ -1,0 +1,10 @@
+{
+    "title": "Ball Balancing Robot",
+    "date": "November 12, 2025",
+    "types": [
+        "Python",
+        "Solidworks"
+    ],
+    "featured": true,
+    "description": "A Stewart platform that balances a ping pong ball using computer vision and PID control."
+}
