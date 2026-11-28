@@ -6,5 +6,6 @@
         "Typescript"
     ],
     "featured": true,
+    "externalLink": "meteor-madness",
     "description": "Simulator for near-Earth asteroid impacts and deflection strategies, built for NASA Space Apps 2025."
 }
