@@ -1,0 +1,8 @@
+{
+    "title": "Calendar Email",
+    "date": "September 8, 2026",
+    "types": [
+        "Python"
+    ],
+    "description": "Daily email summarizing focus blocks from Google Calendar."
+}
