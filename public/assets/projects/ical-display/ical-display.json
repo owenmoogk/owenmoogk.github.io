@@ -1,0 +1,11 @@
+{
+    "title": "Shared Calendars",
+    "date": "September 8, 2026",
+    "externalLink": "ical-display",
+    "types": [
+        "React",
+        "Typescript"
+    ],
+    "featured": true,
+    "description": "Combine public Google Calendars into one color-coded view and share it by GitHub username."
+}
