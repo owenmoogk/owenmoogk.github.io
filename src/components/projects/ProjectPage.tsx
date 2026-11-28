@@ -104,12 +104,6 @@ export default function ProjectPage() {
             projectName={projectName}
           />
         </div>
-        {metaData.githubLink === undefined && (
-          <Box w="100%">
-            <Title order={3}>Check it out on GitHub!</Title>
-            <GithubCard username="owenmoogk" repository={projectName} />
-          </Box>
-        )}
       </Box>
     );
   }
