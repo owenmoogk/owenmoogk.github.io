@@ -57,12 +57,6 @@ export default function ProjectDirectory() {
             setFilter={setFilter}
             filter={filter}
           />
-          <FilterButton
-            name="mechanical"
-            displayName="Mechanical"
-            setFilter={setFilter}
-            filter={filter}
-          />
         </Flex>
         <TextInput
           onChange={(e) => setSearchQuery(e.target.value)}

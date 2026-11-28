@@ -1,5 +1,6 @@
 import { Box, Text } from '@mantine/core';
 import type { Dispatch, SetStateAction } from 'react';
+import { getTagColor } from './colors';
 
 export default function FilterButton(props: {
   displayName: string;
@@ -10,16 +11,13 @@ export default function FilterButton(props: {
   const { name, filter, displayName } = props;
 
   const isActive = filter === name;
-
+  const color = getTagColor(name);
   return (
     <Box
       onClick={() => props.setFilter(name)}
       style={{
-        border: '2px solid var(--color' + name + ', grey)',
-        backgroundColor: isActive ? 'var(--color' + name + ') !important' : '',
-        color: isActive
-          ? 'var(--textColor) !important'
-          : 'var(--color' + name + ')',
+        border: `2px solid ${color}`,
+        backgroundColor: isActive ? color : '',
         cursor: 'pointer',
         transition: '0.3s',
         margin: '0 5px 5px 0',
