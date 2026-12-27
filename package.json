@@ -2,7 +2,6 @@
   "homepage": "https://owenmoogk.com/",
   "name": "owenmoogk.github.io",
   "private": true,
-  "version": "8.14.0",
   "type": "module",
   "scripts": {
     "start": "vite",
@@ -11,10 +10,7 @@
     "preview": "vite preview",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "yarn lint && yarn typecheck",
-    "ver:major": "git pull && yarn version --major && git push && git push --tags",
-    "ver:minor": "git pull && yarn version --minor && git push && git push --tags",
-    "ver:patch": "git pull && yarn version --patch && git push && git push --tags"
+    "test": "yarn lint && yarn typecheck"
   },
   "dependencies": {
     "@mantine/carousel": "^9.6.1",
